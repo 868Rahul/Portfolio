@@ -2,9 +2,9 @@
   {
     "id": 1,
     "institution": "Dr. D. Y. Patil Institute of Engineering, Management and Research, Pune",
-    "course": "Bachelor of Engineering (B.E.) - Artificial Intelligence & Data Science",
+    "course": "Bachelor of Engineering (B.E.) in Artificial Intelligence & Data Science",
     "university": "Savitribai Phule Pune University",
-    "year": "2023 - 2027",
+    "year": "2023 to 2027",
     "score": "CGPA: 8.70",
     "status": "Current",
     "logo": "assets/images/dyp-logo.jpeg",
@@ -15,7 +15,7 @@
     "institution": "Dr. D. Y. Patil Institute of Engineering, Management and Research, Pune",
     "course": "Honours in Artificial Intelligence & Machine Learning",
     "university": "Savitribai Phule Pune University",
-    "year": "2025 - 2027",
+    "year": "2025 to 2027",
     "status": "Current",
     "logo": "assets/images/dyp-logo.jpeg",
     "color": "pink"

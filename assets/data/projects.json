@@ -11,7 +11,7 @@
             "Next.js",
             "ChromaDB",
             "bge-m3",
-            "Multi-Agent AI"
+            "Multi Agent AI"
         ],
         "github": "https://github.com/868Rahul/AgentVerse",
         "demo": null
@@ -70,7 +70,7 @@
         "tags": [
             "MERN Stack",
             "MongoDB",
-            "Real-time"
+            "Real time"
         ],
         "github": "https://github.com/868Rahul/HM0055_Code200",
         "demo": null
@@ -96,7 +96,7 @@
             "MERN Stack",
             "Socket.io",
             "WebSocket",
-            "Real-time"
+            "Real time"
         ],
         "github": "https://github.com/868Rahul/Reel_Local",
         "demo": "https://reel-local.vercel.app/"

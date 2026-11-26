@@ -71,7 +71,7 @@ MIT License
 
 📞 Contact
 
-📧 Email: 9905singhrahul@gmail.com
+📧 Email: singh205184@gmail.com
 
 💼 LinkedIn: https://linkedin.com/in/rahul-singh868
 

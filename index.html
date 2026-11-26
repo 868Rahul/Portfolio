@@ -4,782 +4,339 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rahul Kumar Singh</title>
+    <title>Rahul Kumar Singh | AI Engineer</title>
     <meta name="description"
-        content="Portfolio of Rahul Kumar Singh - AI Engineer specializing in GenAI, RAG, LangChain, LangGraph, and Agentic AI systems">
+        content="Portfolio of Rahul Kumar Singh, an AI Engineer from Pune. Generative AI, RAG, LangGraph agents and computer vision.">
     <meta name="author" content="Rahul Kumar Singh">
+    <meta name="theme-color" content="#F6F2E9">
+    <link rel="canonical" href="https://868rahul.github.io/portfolio/">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon_img.png">
+    <!-- Social preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rahul Kumar Singh | AI Engineer">
+    <meta property="og:description" content="Generative AI, RAG, LangGraph agents and computer vision. Final year B.E. student in AI and Data Science, Pune.">
+    <meta property="og:url" content="https://868rahul.github.io/portfolio/">
+    <meta property="og:image" content="https://868rahul.github.io/portfolio/assets/images/profile.jpg">
+    <meta name="twitter:card" content="summary">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        primary: 'hsl(var(--primary))',
-                        'primary-foreground': 'hsl(var(--primary-foreground))',
-                        secondary: 'hsl(var(--secondary))',
-                        'secondary-foreground': 'hsl(var(--secondary-foreground))',
-                        background: 'hsl(var(--background))',
-                        foreground: 'hsl(var(--foreground))',
-                        card: 'hsl(var(--card))',
-                        'card-foreground': 'hsl(var(--card-foreground))',
-                        muted: 'hsl(var(--muted))',
-                        'muted-foreground': 'hsl(var(--muted-foreground))',
-                        accent: 'hsl(var(--accent))',
-                        'accent-foreground': 'hsl(var(--accent-foreground))',
-                        border: 'hsl(var(--border))',
-                        'sidebar-background': 'hsl(var(--sidebar-background))',
-                        'sidebar-foreground': 'hsl(var(--sidebar-foreground))',
-                        'sidebar-primary': 'hsl(var(--sidebar-primary))',
-                        'sidebar-accent': 'hsl(var(--sidebar-accent))',
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="icon" type="image/png" href="assets/favicon/favicon_img.png">
 
-    <!-- Custom Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-
-    <!-- Google Fonts -->
+    <!-- Fonts: Fraunces (display), Instrument Sans (body), JetBrains Mono (labels) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css?v=6">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Rahul Kumar Singh",
+      "jobTitle": "AI Engineer",
+      "url": "https://868rahul.github.io/portfolio/",
+      "image": "https://868rahul.github.io/portfolio/assets/images/profile.jpg",
+      "email": "mailto:singh205184@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+      "alumniOf": "Dr. D. Y. Patil Institute of Engineering, Management and Research",
+      "sameAs": ["https://github.com/868Rahul", "https://linkedin.com/in/rahul-singh868"]
+    }
+    </script>
 </head>
 
-<body class="bg-background text-foreground font-sans antialiased">
-    <!-- Navigation Sidebar -->
-    <nav id="sidebar"
-        class="fixed left-0 top-0 h-full w-64 bg-sidebar-background text-sidebar-foreground z-50 flex flex-col transform transition-transform duration-300">
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
 
-        <!-- Close Button for Mobile -->
-        <button id="sidebar-close"
-            class="lg:hidden absolute top-4 right-4 text-sidebar-foreground hover:text-sidebar-primary transition-colors z-10">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-            </svg>
-        </button>
+    <!-- Top bar: name on the left, links in the centre, resume on the right -->
+    <header class="topbar" id="top">
+        <div class="wrap topbar__inner">
+            <a href="#home" class="brand" aria-label="Rahul Kumar Singh, home">Rahul Kumar Singh</a>
 
-        <!-- Profile Section (Fixed - No Scroll) -->
-        <div class="p-6 flex-shrink-0">
-            <div class="flex flex-col items-center">
-                <div
-                    class="profile-image-wrapper w-28 h-28 rounded-full flex items-center justify-center mb-4 border-2 border-primary/60 relative bg-secondary/80 overflow-hidden">
-                    <img src="assets/images/profile.jpg" alt="Profile" class="w-full h-full object-cover rounded-full"
-                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                    <svg class="w-20 h-20 text-sidebar-foreground/50 hidden" fill="none" stroke="currentColor"
-                        viewBox="0 0 24 24" style="display: none;">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                            d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-                    </svg>
-                </div>
-                <h1 class="text-2xl font-bold text-white mb-2">Rahul Kumar Singh</h1>
-                <p class="text-sm text-sidebar-foreground/70 text-center mb-3">AI Engineer</p>
-            </div>
-        </div>
-
-        <!-- Navigation Menu (Scrollable) -->
-        <div class="flex-1 overflow-y-auto overflow-x-hidden px-6 pt-4">
-            <ul class="space-y-1 pb-4">
-                <li>
-                    <a href="#home" class="nav-link active" data-section="home">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
-                            </path>
-                        </svg>
-                        <span>Home</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#about" class="nav-link" data-section="about">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-                        </svg>
-                        <span>About</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#skills" class="nav-link" data-section="skills">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
-                            </path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                        </svg>
-                        <span>Skills</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#projects" class="nav-link" data-section="projects">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
-                            </path>
-                        </svg>
-                        <span>Projects</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#experience" class="nav-link" data-section="experience">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                            </path>
-                        </svg>
-                        <span>Experience</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#education" class="nav-link" data-section="education">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M12 14l9-5-9-5-9 5 9 5z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z">
-                            </path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M12 14v7m0 0v-7m0 7h6.75M12 21H5.25"></path>
-                        </svg>
-                        <span>Education</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#certifications" class="nav-link" data-section="certifications">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z">
-                            </path>
-                        </svg>
-                        <span>Certificates</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#achievements" class="nav-link" data-section="achievements">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M12 2v6m6 2h4l-2 6h-4l-2 6H10l-2-6H4l-2-6h4V8"></path>
-                        </svg>
-                        <span>Achievements</span>
-                    </a>
-                </li>
-                <li>
-                    <a href="#contact" class="nav-link" data-section="contact">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                            </path>
-                        </svg>
-                        <span>Contact</span>
-                    </a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Download Resume Button (Fixed - No Scroll) -->
-        <div class="p-6 border-t border-sidebar-border">
-            <a href="assets/Rahul__Singh.pdf" target="_blank" rel="noopener noreferrer" class="btn-download-cv w-full"
-                download>
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                        d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
-                    </path>
-                </svg>
-                <span>Resume</span>
-            </a>
-        </div>
-    </nav>
-
-    <!-- Sidebar Overlay for Mobile -->
-    <div id="sidebar-overlay" class="fixed inset-0 bg-black/50 z-40 lg:hidden hidden"></div>
-
-    <!-- Mobile Navigation -->
-    <nav id="mobile-nav"
-        class="lg:hidden fixed top-0 left-0 right-0 bg-sidebar-background text-sidebar-foreground z-50 p-4">
-        <div class="flex justify-between items-center">
-            <h1 class="text-xl font-bold text-sidebar-primary">Rahul Kumar Singh</h1>
-            <button id="mobile-menu-btn"
-                class="text-sidebar-foreground p-2 hover:text-sidebar-primary transition-colors">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
-                    </path>
-                </svg>
+            <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle__label">Menu</span>
             </button>
+
+            <nav class="nav" id="site-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#about" data-section="about">About</a></li>
+                    <li><a href="#projects" data-section="projects">Work</a></li>
+                    <li><a href="#experience" data-section="experience">Experience</a></li>
+                    <li><a href="#skills" data-section="skills">Stack</a></li>
+                    <li><a href="#credentials" data-section="credentials">Credentials</a></li>
+                    <li><a href="#resume" data-section="resume">Resume</a></li>
+                    <li><a href="#contact" data-section="contact">Contact</a></li>
+                </ul>
+                <a class="btn btn--sm btn--dark nav__cta" href="assets/Rahul__Singh.pdf" download="Rahul_Kumar_Singh_Resume.pdf">
+                    <span>Resume</span>
+                    <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+                </a>
+            </nav>
         </div>
-        <ul id="mobile-menu" class="hidden mt-4 space-y-2">
-            <li><a href="#home" class="nav-link block py-2" data-section="home"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg><span>Home</span></a></li>
-            <li><a href="#about" class="nav-link block py-2" data-section="about"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg><span>About</span></a></li>
-            <li><a href="#skills" class="nav-link block py-2" data-section="skills"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg><span>Skills</span></a></li>
-            <li><a href="#projects" class="nav-link block py-2" data-section="projects"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg><span>Projects</span></a></li>
-            <li><a href="#experience" class="nav-link block py-2" data-section="experience"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><span>Experience</span></a></li>
-            <li><a href="#education" class="nav-link block py-2" data-section="education"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path></svg><span>Education</span></a></li>
-            <li><a href="#certifications" class="nav-link block py-2" data-section="certifications"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg><span>Certificates</span></a></li>
-            <li><a href="#contact" class="nav-link block py-2" data-section="contact"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg><span>Contact</span></a></li>
-        </ul>
-    </nav>
+    </header>
 
-    <!-- Main Content -->
-    <main class="lg:ml-64">
+    <main id="main">
 
-        <!-- ═══════════════════════════════════════════
-             HERO SECTION — UPDATED
-        ════════════════════════════════════════════ -->
-        <section id="home" class="min-h-screen flex items-center py-20 px-6">
-            <div class="max-w-7xl mx-auto w-full">
-                <div class="grid lg:grid-cols-2 gap-12 items-center">
-                    <!-- Left Content -->
-                    <div>
-                        <p class="text-primary font-semibold tracking-wide mb-4">Hello, I'm</p>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="wrap hero__grid">
+                <div class="hero__text">
+                    <p class="status"><span class="status__dot" aria-hidden="true"></span>Open to AI Engineer roles · 2027 batch</p>
 
-                        <h1 class="text-5xl md:text-7xl font-bold text-foreground leading-tight mb-4">
-                            Rahul Singh<span class="text-primary">.</span>
-                        </h1>
+                    <h1 class="hero__name">
+                        <span class="line"><span>Rahul Kumar</span></span>
+                        <span class="line"><span>Singh</span></span>
+                    </h1>
 
-                        <h2 class="text-2xl md:text-3xl font-medium text-muted-foreground mb-6">
-                            AI Engineering Student
-                        </h2>
+                    <p class="hero__lede">
+                        I'm an AI engineer in the making. I build with LLMs, RAG and computer vision, and I like
+                        taking an idea all the way to a working, deployed product. Final year B.E. student in
+                        AI and Data Science, based in <em>Pune</em>.
+                    </p>
 
-                        <p class="text-lg text-muted-foreground max-w-xl leading-relaxed mb-8">
-                            Building intelligent AI applications that solve real world problems. Specializing in Generative AI, RAG, AI Agents, and Computer Vision, with hands on experience developing and deploying end to end AI solutions.
-                        </p>
-
-                        <div class="flex flex-wrap lg:flex-nowrap gap-4 mb-8">
-                            <a href="#projects" class="btn-primary whitespace-nowrap">
-                                View Projects
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M3 7a2 2 0 012-2h3l2 2h9a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z">
-                                    </path>
-                                </svg>
-                            </a>
-                            <a href="assets/Rahul__Singh.pdf" target="_blank" rel="noopener noreferrer"
-                                class="btn-primary whitespace-nowrap">
-                                View Resume
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z">
-                                    </path>
-                                </svg>
-                            </a>
-                            <a href="#contact" class="btn-secondary flex items-center justify-center p-2 rounded-md"
-                                title="Get in touch">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.77 9.77 0 01-4-.8L3 20l1.8-3.2A7.96 7.96 0 013 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
-                                    </path>
-                                </svg>
-                            </a>
-                        </div>
-
-                        <div class="flex items-center gap-4">
-                            <a href="https://github.com/868Rahul" target="_blank" rel="noopener noreferrer"
-                                class="social-link" aria-label="GitHub">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                    <path
-                                        d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                </svg>
-                            </a>
-                            <a href="https://linkedin.com/in/rahul-singh868" target="_blank" rel="noopener noreferrer"
-                                class="social-link" aria-label="LinkedIn">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                    <path
-                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                                </svg>
-                            </a>
-                            <a href="mailto:9905singhrahul@gmail.com" class="social-link" aria-label="Email">
-                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                                    </path>
-                                </svg>
-                            </a>
-                        </div>
+                    <div class="hero__cta">
+                        <a class="btn" href="#projects">See my work <span class="arrow">→</span></a>
+                        <a class="btn btn--ghost" href="#resume">Read my resume</a>
                     </div>
 
-                    <!-- Right Image — unchanged -->
-                    <div class="hidden lg:block">
-                        <div class="relative">
-                            <div
-                                class="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary/5 rounded-3xl transform rotate-6">
-                            </div>
-                            <div
-                                class="relative bg-gradient-to-br from-primary/30 to-secondary/30 rounded-3xl p-8 shadow-2xl">
-                                <div
-                                    class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-primary/40 to-secondary/40 flex items-center justify-center">
-                                    <img src="assets/images/profile.jpg" alt="Rahul Kumar Singh"
-                                        class="w-full h-full object-cover"
-                                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                                    <svg class="w-64 h-64 text-primary/50 hidden" fill="none" stroke="currentColor"
-                                        viewBox="0 0 24 24" style="display: none;">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
-                                            d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
-                                        </path>
-                                    </svg>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <p class="hero__links">
+                        <a href="https://github.com/868Rahul" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://linkedin.com/in/rahul-singh868" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="mailto:singh205184@gmail.com">Email</a>
+                    </p>
                 </div>
+
+                <figure class="portrait">
+                    <div class="portrait__frame">
+                        <img src="assets/images/profile.jpg" alt="Portrait of Rahul Kumar Singh" width="800" height="800">
+                    </div>
+                    <figcaption>Pune, India</figcaption>
+                </figure>
+            </div>
+
+            <div class="wrap">
+                <dl class="numbers" aria-label="Selected numbers">
+                    <div><dt>CGPA · B.E. AI &amp; DS</dt><dd data-count="8.70" data-decimals="2">8.70</dd></div>
+                    <div><dt>ML internships · 2026</dt><dd data-count="2">2</dd></div>
+                    <div><dt>Projects on GitHub</dt><dd data-count="7">7</dd></div>
+                    <div><dt>Teams outperformed · PBL 2025</dt><dd data-count="35" data-suffix="+">35<em>+</em></dd></div>
+                </dl>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════════
-             ABOUT SECTION — UPDATED
-        ════════════════════════════════════════════ -->
-        <section id="about" class="py-20 px-6">
-            <div class="max-w-4xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    About <span class="text-primary">Me</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Getting to know who I am</p>
+        <!-- 01 About -->
+        <section id="about" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">01 / About</p>
+                    <h2>A bit about <em>me</em></h2>
+                </header>
 
-                <div class="grid md:grid-cols-2 gap-12">
-                    <div class="space-y-6">
-                        <div class="space-y-4">
-                            <p class="text-lg text-muted-foreground leading-relaxed">
-                                I'm a final year B.E. student in AI &amp; Data Science at DYPIEMR, Pune, specializing in Generative AI, RAG, AI agents, and computer vision.
-                            </p>
-                            <p class="text-lg text-muted-foreground leading-relaxed">
-                                I've built AI applications like AgentVerse and an oral health analysis system, gaining hands on experience in model integration, backend development, and deployment.
-                            </p>
-                            <p class="text-lg text-muted-foreground leading-relaxed">
-                                I enjoy turning complex problems into practical AI solutions by combining intelligent models with reliable software. I'm continuously exploring emerging AI technologies and building end-to-end applications that create real world impact.
-                            </p>
-                        </div>
-                        <p class="text-muted-foreground leading-relaxed italic border-l-4 border-primary pl-4">
-                            "I believe AI engineering is more than building models — it's about turning ideas into useful applications that solve real world problems."
+                <div class="about">
+                    <div class="about__text">
+                        <p class="about__lead">
+                            I'm a final year B.E. student in AI &amp; Data Science at DYPIEMR, Pune, specializing in
+                            Generative AI, RAG, AI agents, and computer vision.
                         </p>
+                        <p>
+                            I've built AI applications like AgentVerse and an oral health analysis system, gaining
+                            hands on experience in model integration, backend development, and deployment.
+                        </p>
+                        <p>
+                            I enjoy turning complex problems into practical AI solutions by combining intelligent
+                            models with reliable software. I'm continuously exploring emerging AI technologies and
+                            building end to end applications that create real world impact.
+                        </p>
+                        <blockquote class="about__quote">
+                            "I believe AI engineering is more than building models. It's about turning ideas into
+                            useful applications that solve real world problems."
+                        </blockquote>
                     </div>
-                    <div>
-                        <h3 class="text-xl font-semibold mb-4 text-foreground">What I Bring</h3>
-                        <ul class="space-y-3">
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-muted-foreground">Generative AI & Agentic Systems — RAG pipelines, LLM applications, and multi-agent workflows using LangGraph, LangChain, and ChromaDB.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-muted-foreground">Machine Learning & Computer Vision — Model development and integration using Scikit-learn, PyTorch, TensorFlow, and YOLO.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-muted-foreground">Backend & API Development — Building AI powered services with Python, FastAPI, Flask, and REST APIs.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <svg class="w-5 h-5 text-primary mt-0.5 flex-shrink-0" fill="none" stroke="currentColor"
-                                    viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 13l4 4L19 7"></path>
-                                </svg>
-                                <span class="text-muted-foreground">End to End Deployment — Integrating models with web applications and deploying solutions using Docker, Vercel, Render, and Hugging Face Spaces.</span>
-                            </li>
+
+                    <aside class="bring" aria-label="What I bring">
+                        <h3 class="bring__title">What I bring</h3>
+                        <ul>
+                            <li><strong>Generative AI and Agentic Systems.</strong> RAG pipelines, LLM applications and multi agent workflows using LangGraph, LangChain and ChromaDB.</li>
+                            <li><strong>Machine Learning and Computer Vision.</strong> Model development and integration using Scikit-learn, PyTorch, TensorFlow and YOLO.</li>
+                            <li><strong>Backend and API Development.</strong> Building AI powered services with Python, FastAPI, Flask and REST APIs.</li>
+                            <li><strong>End to End Deployment.</strong> Integrating models with web applications and deploying solutions using Docker, Vercel, Render and Hugging Face Spaces.</li>
                         </ul>
-                    </div>
+                    </aside>
                 </div>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════════
-             SKILLS SECTION — UPDATED
-        ════════════════════════════════════════════ -->
-        <section id="skills" class="py-20 px-6 bg-muted/30">
-            <div class="max-w-6xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    My <span class="text-primary">Skills</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Technologies and tools I work with</p>
+        <!-- 02 Work -->
+        <section id="projects" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">02 / Work</p>
+                    <h2>Things I've <em>built</em></h2>
+                    <p class="section__sub">AI systems from the model to the interface to deployment.</p>
+                </header>
+                <div id="projects-container" class="proj-list">
+                    <!-- Loaded by js/script.js -->
+                </div>
+                <div class="proj-more" id="projects-more"></div>
+            </div>
+        </section>
 
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-
-                    <!-- Card 1: Generative AI & LLMs -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
-                                    </path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">Generative AI & LLMs</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">Large Language Models</span>
-                            <span class="skill-tag">RAG Pipelines</span>
-                            <span class="skill-tag">LangChain</span>
-                            <span class="skill-tag">LangGraph</span>
-                            <span class="skill-tag">Agentic AI</span>
-                            <span class="skill-tag">Prompt Engineering</span>
-                            <span class="skill-tag">MCP</span>                            
-                        </div>
-                    </div>
-
-                    <!-- Card 2: ML & Deep Learning -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
-                                    </path>
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">ML & Deep Learning</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">Machine Learning</span>
-                            <span class="skill-tag">Deep Learning</span>
-                            <span class="skill-tag">NLP</span>
-                            <span class="skill-tag">Computer Vision</span>
-                            <span class="skill-tag">TensorFlow</span>
-                            <span class="skill-tag">PyTorch</span>
-                            <span class="skill-tag">Scikit-Learn</span>
-                            <span class="skill-tag">Transformers</span>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: AI Backend & Deployment -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01">
-                                    </path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">AI Backend & Deployment</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">FastAPI</span>
-                            <span class="skill-tag">Docker</span>
-                            <span class="skill-tag">REST APIs</span>
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">AWS</span>
-                            <span class="skill-tag">GCP</span>
-                            <span class="skill-tag">Oracle Cloud</span>
-                        </div>
-                    </div>
-
-                    <!-- Card 4: Data & Databases -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4">
-                                    </path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">Data & Databases</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">NumPy</span>
-                            <span class="skill-tag">Pandas</span>
-                            <span class="skill-tag">Vector Databases</span>
-                            <span class="skill-tag">MySQL</span>
-                            <span class="skill-tag">MongoDB</span>
-                            <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">Data Science</span>
-                        </div>
-                    </div>
-
-                    <!-- Card 5: Tools & Workflow -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">Tools & Workflow</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
-                            <span class="skill-tag">VS Code</span>
-                            <span class="skill-tag">Postman</span>
-                            <span class="skill-tag">LangSmith</span>
-                            <span class="skill-tag">Jupyter</span>
-                        </div>
-                    </div>
-
-                    <!-- Card 6: Currently Exploring -->
-                    <div class="skill-card">
-                        <div class="flex items-center gap-3 mb-4">
-                            <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                                </svg>
-                            </div>
-                            <h3 class="font-semibold text-foreground">Currently Exploring</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="skill-tag">LLM Evaluation</span>
-                            <span class="skill-tag">Fine-tuning (LoRA/QLoRA)</span>
-                            <span class="skill-tag">AI Security</span>
-                            <span class="skill-tag">Multimodal AI</span>
-                        </div>
-                    </div>
-
+        <!-- 03 Experience -->
+        <section id="experience" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">03 / Experience</p>
+                    <h2>Where I've <em>worked</em></h2>
+                    <p class="section__sub">Two machine learning internships in 2026.</p>
+                </header>
+                <div id="experience-container" class="rows">
+                    <!-- Loaded by js/script.js -->
                 </div>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════════
-             PROJECTS SECTION — DYNAMIC (unchanged structure)
-        ════════════════════════════════════════════ -->
-        <section id="projects" class="py-20 px-6">
-            <div class="max-w-6xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    Featured <span class="text-primary">Projects</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">End to end AI systems I've built</p>
-                <div id="projects-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Projects loaded dynamically via script.js -->
+        <!-- 04 Stack -->
+        <section id="skills" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">04 / Stack</p>
+                    <h2>What I <em>work</em> with</h2>
+                </header>
+
+                <dl class="stack">
+                    <div class="stack__row">
+                        <dt>Generative AI &amp; LLMs</dt>
+                        <dd>Large Language Models · RAG pipelines · LangChain · LangGraph · Agentic AI · Prompt engineering · MCP</dd>
+                    </div>
+                    <div class="stack__row">
+                        <dt>ML &amp; Deep Learning</dt>
+                        <dd>Machine Learning · Deep Learning · NLP · Computer Vision · TensorFlow · PyTorch · Scikit-learn · Transformers</dd>
+                    </div>
+                    <div class="stack__row">
+                        <dt>Backend &amp; Deployment</dt>
+                        <dd>Python · FastAPI · REST APIs · Docker · AWS · GCP · Oracle Cloud</dd>
+                    </div>
+                    <div class="stack__row">
+                        <dt>Data &amp; Databases</dt>
+                        <dd>NumPy · Pandas · Vector databases · MySQL · MongoDB · SQL</dd>
+                    </div>
+                    <div class="stack__row">
+                        <dt>Tools</dt>
+                        <dd>Git · GitHub · VS Code · Postman · LangSmith · Jupyter</dd>
+                    </div>
+                    <div class="stack__row stack__row--soft">
+                        <dt>Learning now</dt>
+                        <dd>LLM evaluation · Fine tuning (LoRA / QLoRA) · AI security · Multimodal AI</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- 05 Credentials -->
+        <section id="credentials" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">05 / Credentials</p>
+                    <h2>Education, certificates and <em>awards</em></h2>
+                </header>
+
+                <div id="education" class="sub">
+                    <h3 class="sub__title">Education</h3>
+                    <div id="education-container" class="rows"></div>
+                </div>
+
+                <div id="certifications" class="sub">
+                    <h3 class="sub__title">Certifications</h3>
+                    <div id="certifications-container" class="rows"></div>
+                </div>
+
+                <div id="achievements" class="sub">
+                    <h3 class="sub__title">Hackathons &amp; awards</h3>
+                    <div id="achievements-container" class="rows"></div>
                 </div>
             </div>
         </section>
 
-        <!-- ═══════════════════════════════════════════
-             EXPERIENCE SECTION — DYNAMIC (unchanged structure)
-        ════════════════════════════════════════════ -->
-        <section id="experience" class="py-20 px-6 bg-muted/30">
-            <div class="max-w-4xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    My <span class="text-primary">Experience</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Internships, hackathons, and achievements</p>
-                <div id="experience-container">
-                    <!-- Experience loaded dynamically via script.js -->
-                </div>
-            </div>
-        </section>
+        <!-- 06 Resume (viewed on this page) -->
+        <section id="resume" class="section">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">06 / Resume</p>
+                    <h2>Read it <em>here</em>, or take a copy</h2>
+                </header>
 
-        <!-- ═══════════════════════════════════════════
-             EDUCATION SECTION — DYNAMIC (unchanged structure)
-        ════════════════════════════════════════════ -->
-        <section id="education" class="py-20 px-6">
-            <div class="max-w-4xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    My <span class="text-primary">Education</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Academic background and achievements</p>
-                <div id="education-container" class="space-y-6">
-                    <!-- Education loaded dynamically via script.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════
-             CERTIFICATIONS SECTION — DYNAMIC (unchanged structure)
-        ════════════════════════════════════════════ -->
-        <section id="certifications" class="py-20 px-6 bg-muted/30">
-            <div class="max-w-6xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    My <span class="text-primary">Certifications</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Professional credentials and achievements</p>
-                <div id="certifications-container" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <!-- Certifications loaded dynamically via script.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════
-             ACHIEVEMENTS SECTION — DYNAMIC
-        ════════════════════════════════════════════ -->
-        <section id="achievements" class="py-20 px-6">
-            <div class="max-w-6xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    My <span class="text-primary">Achievements</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">Recognitions across competitions, institutions, and domains</p>
-                <div id="achievements-container" class="grid sm:grid-cols-1 lg:grid-cols-2 gap-6">
-                    <!-- Achievements loaded dynamically via js/script.js -->
-                </div>
-            </div>
-        </section>
-
-        <!-- ═══════════════════════════════════════════
-             CONTACT SECTION — UPDATED
-        ════════════════════════════════════════════ -->
-        <section id="contact" class="py-20 px-6">
-            <div class="max-w-5xl mx-auto">
-                <h2 class="section-title text-center mb-4">
-                    Get In <span class="text-primary">Touch</span>
-                </h2>
-                <p class="section-subtitle text-center mb-12">
-                    Open to AI Engineer roles, internships, and collaborations
-                </p>
-
-                <div class="grid md:grid-cols-2 gap-12">
-                    <!-- Contact Info -->
-                    <div class="space-y-8">
-                        <div>
-                            <h3 class="text-xl font-bold text-foreground mb-6">Let's Connect</h3>
-                            <p class="text-muted-foreground mb-8">
-                                I'm actively looking for AI Engineer internships and placement opportunities (2027 batch).
-                                If you're working on something interesting in GenAI, RAG, or Agentic AI let's talk.
-                            </p>
-                        </div>
-
-                        <div class="space-y-4">
-                            <a href="mailto:9905singhrahul@gmail.com" class="contact-card">
-                                <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
-                                        </path>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="text-sm text-muted-foreground">Email</p>
-                                    <p class="font-medium text-foreground">9905singhrahul@gmail.com</p>
-                                </div>
+                <div class="resume">
+                    <div class="resume__bar">
+                        <span class="resume__name">Rahul_Kumar_Singh_Resume.pdf</span>
+                        <span class="resume__actions">
+                            <a class="btn btn--sm btn--ghost" href="assets/Rahul__Singh.pdf" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+                            <a class="btn btn--sm" href="assets/Rahul__Singh.pdf" download="Rahul_Kumar_Singh_Resume.pdf">
+                                <span>Download</span>
+                                <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
                             </a>
-
-                            <a href="https://linkedin.com/in/rahul-singh868" target="_blank" rel="noopener noreferrer"
-                                class="contact-card">
-                                <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                        <path
-                                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="text-sm text-muted-foreground">LinkedIn</p>
-                                    <p class="font-medium text-foreground">linkedin.com/in/rahul-singh868</p>
-                                </div>
-                            </a>
-
-                            <a href="https://github.com/868Rahul" target="_blank" rel="noopener noreferrer"
-                                class="contact-card">
-                                <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                        <path
-                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="text-sm text-muted-foreground">GitHub</p>
-                                    <p class="font-medium text-foreground">github.com/868Rahul</p>
-                                </div>
-                            </a>
-
-                            <div class="contact-card">
-                                <div class="p-3 rounded-lg bg-primary/10 text-primary">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
-                                        </path>
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <p class="text-sm text-muted-foreground">Location</p>
-                                    <p class="font-medium text-foreground">Pune, Maharashtra, India (411044)</p>
-                                </div>
-                            </div>
-                        </div>
+                        </span>
                     </div>
-
-                    <!-- Contact Form — unchanged -->
-                    <div>
-                        <form id="contact-form" class="space-y-5">
-                            <div>
-                                <label for="name" class="block text-sm font-medium text-foreground mb-2">Your
-                                    Name</label>
-                                <input type="text" id="name" name="name" required class="form-input"
-                                    placeholder="John Doe">
-                            </div>
-                            <div>
-                                <label for="email" class="block text-sm font-medium text-foreground mb-2">Your
-                                    Email</label>
-                                <input type="email" id="email" name="email" required class="form-input"
-                                    placeholder="john@example.com">
-                            </div>
-                            <div>
-                                <label for="message"
-                                    class="block text-sm font-medium text-foreground mb-2">Message</label>
-                                <textarea id="message" name="message" required rows="5" class="form-input resize-none"
-                                    placeholder="Tell me about the opportunity..."></textarea>
-                            </div>
-                            <button type="submit" class="btn-primary w-full">
-                                Send Message
-                            </button>
-                        </form>
-                    </div>
+                    <object class="resume__frame" data="assets/Rahul__Singh.pdf#toolbar=0&navpanes=0&view=FitH" type="application/pdf" aria-label="Resume of Rahul Kumar Singh">
+                        <p class="resume__fallback">
+                            Your browser can't show PDFs inline.
+                            <a class="link" href="assets/Rahul__Singh.pdf" target="_blank" rel="noopener noreferrer">Open the resume in a new tab</a>
+                            or use the download button above.
+                        </p>
+                    </object>
                 </div>
             </div>
         </section>
 
-        <!-- Footer — UPDATED -->
-        <footer class="py-8 px-6 border-t border-border">
-            <div class="max-w-6xl mx-auto text-center text-muted-foreground text-sm">
-                <p>&copy; 2026 Rahul Kumar Singh. All rights reserved.</p>
-                <p class="mt-1">AI Engineer · GenAI · RAG · LangChain · LangGraph · MCP</p>
+        <!-- 07 Contact -->
+        <section id="contact" class="section section--last">
+            <div class="wrap">
+                <header class="section__head">
+                    <p class="label">07 / Contact</p>
+                    <h2>Let's <em>talk</em></h2>
+                    <p class="section__sub">I'm looking for AI Engineer internships and placements for the 2027 batch. If you're working on GenAI, RAG or agent systems, I'd love to hear from you.</p>
+                </header>
+
+                <div class="contact">
+                    <a class="mail" href="mailto:singh205184@gmail.com">singh205184<wbr>@gmail.com</a>
+
+                    <dl class="contact-list">
+                        <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/rahul-singh868" target="_blank" rel="noopener noreferrer">linkedin.com/in/rahul-singh868 ↗</a></dd></div>
+                        <div><dt>GitHub</dt><dd><a href="https://github.com/868Rahul" target="_blank" rel="noopener noreferrer">github.com/868Rahul ↗</a></dd></div>
+                        <div><dt>Location</dt><dd>Pune, Maharashtra, India</dd></div>
+                        <div><dt>Resume</dt><dd><a href="assets/Rahul__Singh.pdf" download="Rahul_Kumar_Singh_Resume.pdf">Download the PDF ↓</a></dd></div>
+                    </dl>
+                </div>
             </div>
-        </footer>
+        </section>
     </main>
 
-    <!-- Certificate Modal — unchanged -->
-    <div id="certificate-modal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4">
-        <div class="relative max-w-4xl max-h-full">
-            <img id="certificate-modal-image" src="" alt="Certificate"
-                class="max-w-full max-h-full object-contain rounded-lg">
-            <button id="certificate-modal-close"
-                class="absolute top-4 right-4 text-white bg-black/50 rounded-full p-2 hover:bg-black/70 transition-colors">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
-                    </path>
-                </svg>
-            </button>
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <span>© 2026 Rahul Kumar Singh</span>
+            <span>Updated November 2026</span>
+        </div>
+    </footer>
+
+    <!-- Certificate viewer -->
+    <div id="certificate-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Certificate">
+        <div class="modal__box modal__box--image">
+            <img id="certificate-modal-image" src="" alt="Certificate">
+            <button id="certificate-modal-close" class="modal__close" aria-label="Close">×</button>
         </div>
     </div>
 
-    <!-- Achievements Modal -->
-    <div id="achievement-modal" class="fixed inset-0 bg-black/80 z-50 hidden flex items-center justify-center p-4">
-        <div class="relative max-w-3xl max-h-full w-full bg-card rounded-lg p-6 overflow-auto">
-            <button id="achievement-modal-close" class="absolute top-4 right-4 text-foreground bg-black/10 rounded-full p-2 hover:bg-black/20 transition-colors">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                </svg>
-            </button>
-            <div id="achievement-modal-content">
-                <!-- Populated dynamically -->
-            </div>
+    <!-- Achievement viewer -->
+    <div id="achievement-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Achievement details">
+        <div class="modal__box">
+            <button id="achievement-modal-close" class="modal__close" aria-label="Close">×</button>
+            <div id="achievement-modal-content"></div>
         </div>
     </div>
 
-    <!-- Scripts — unchanged -->
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=6"></script>
 </body>
 
 </html>
