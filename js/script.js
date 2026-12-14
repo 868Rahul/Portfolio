@@ -61,7 +61,7 @@ const experiences = [
     company: 'RVNS Solutions Private Limited',
     period: 'Feb 2026 to May 2026',
     description: [
-      'Integrated a custom trained YOLOv8 model into an AI powered oral health analysis application to detect five oral conditions.',
+      'Integrated a YOLOv8s model fine tuned from pretrained weights into an AI powered oral health screening application to detect and localize five oral conditions: cancer, calculus, caries, gingivitis, and ulcers.',
       'Developed backend integrations using React.js, Node.js, Express.js and Flask to connect AI inference with application functionality.',
       'Implemented authentication, confidence score tracking and prediction history management.',
       'Supported cloud deployment across Vercel, Render and Hugging Face Spaces for accessible AI inference and user testing.'
