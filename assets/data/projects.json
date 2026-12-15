@@ -1,5 +1,20 @@
 [
     {
+        "title": "Nutrio",
+        "description": "For my final-year project, I built a mobile app that scans ingredient labels on packaged foods. Shoppers can photograph a label and explore a visual breakdown of the ingredients.",
+        "tags": [
+            "Final-Year Project",
+            "React Native",
+            "TypeScript",
+            "Python",
+            "Firebase"
+        ],
+        "github": "https://github.com/868Rahul/Nutrio",
+        "demo": null,
+        "image": "assets/Projects/nutrio-cover.png",
+        "imageAlt": "Nutrio app mockup showing a granola label, its ingredients and an almond allergen alert"
+    },
+    {
         "title": "AgentVerse",
         "description": "Built a multi agent AI platform using LangGraph, FastAPI, and Next.js, featuring specialized agents for mathematical problem solving, code generation, and general queries. Integrated a RAG pipeline with ChromaDB and BGE-M3 embeddings for knowledge base question answering, alongside custom tool invocation, persistent chat history, and real time response streaming using Server-Sent Events (SSE).",
         "image": "assets/Projects/Agentverse.png",
@@ -17,7 +32,7 @@
         "demo": null
     },
     {
-        "title": "AI Based Oral Health Analysis System",
+        "title": "AI-Based Oral Health Analysis",
         "description": "Developed an AI powered oral health analysis application integrating a custom trained YOLOv8 model to identify five oral conditions: cancer, calculus, caries, gingivitis, and ulcers. Built a full stack inference pipeline using React.js, Node.js, Express.js, and Flask, with confidence score tracking, user authentication, MongoDB Atlas storage, and prediction history. Deployed the application using Vercel, Render, and Hugging Face Spaces.",
         "image": "assets/Projects/oral-ai.png",
         "tags": [
@@ -30,26 +45,44 @@
             "MongoDB",
             "OpenCV"
         ],
-        "github": "https://github.com/868Rahul/AI-Based-Oral-Health-Analysis-System-YOLOv8-",
+        "github": "https://github.com/868Rahul/AI_Based_Oral_Health_Analysis",
         "demo": "https://ai-based-oral-health-analysis-syste.vercel.app/dashboard"
     },
     {
-        "title": "Customer Churn Prediction System",
-        "description": "End to end machine learning system to predict customer churn using real world Telco data. Includes data cleaning, feature engineering, pipelines, model comparison, explainable AI, and Streamlit deployment with churn probability and risk level.",
-        "image": "assets/Projects/customer-churn.png",
+        "title": "Drone Surveillance System",
+        "description": "Built VIRA, a computer vision system that brings drone and CCTV footage into one dashboard. It tracks drone locations, estimates crowd density and displays real-time alerts alongside live video.",
+        "image": "assets/Projects/drone-surveillance.png",
         "tags": [
-            "Machine Learning",
-            "Scikit-learn",
-            "Pipelines",
-            "EDA",
-            "Streamlit",
-            "Explainable AI"
+            "Computer Vision",
+            "YOLOv11",
+            "FaceNet",
+            "OpenCV",
+            "FastAPI",
+            "WebSockets"
         ],
-        "github": "https://github.com/868Rahul/customer-churn-prediction-ml",
+        "github": "https://github.com/868Rahul/Drone-Surveillance-System",
         "demo": null
     },
     {
-        "title": "IPL 50+ Score Prediction System",
+        "title": "RetainIQ — Customer Churn Prediction",
+        "description": "Built a platform that ranks telecom customers by churn risk. Teams can score individual accounts or upload a CSV, explore risk factors with SHAP and simulate outreach under a retention budget.",
+        "image": "assets/Projects/retainiq.png",
+        "tags": [
+            "XGBoost",
+            "Scikit-learn",
+            "SHAP",
+            "FastAPI",
+            "Streamlit",
+            "MLflow",
+            "DVC",
+            "Docker"
+        ],
+        "github": "https://github.com/868Rahul/Retainiq_churn_prediction",
+        "demo": null,
+        "result": "XGBoost achieved a ROC-AUC of 0.8551 on 1,409 held-out accounts. At a 0.29 threshold, it identified 270 of 374 churners (72.2% recall)."
+    },
+    {
+        "title": "IPL Score Prediction",
         "description": "End to end data analytics to machine learning system to predict whether a batsman will score 50+ runs. Includes EDA, feature engineering, data leakage prevention, Gradient Boosting model, and Streamlit deployment.",
         "image": "assets/Projects/ipl-50plus.png",
         "tags": [
@@ -60,33 +93,8 @@
             "Scikit-learn",
             "Streamlit"
         ],
-        "github": "https://github.com/868Rahul/IPL-Data-Analysis",
+        "github": "https://github.com/868Rahul/IPL_Data_Analysis",
         "demo": null
-    },
-    {
-        "title": "MediLog",
-        "description": "Medical data platform for simplified patient record management and real time access to critical information (First Hackathon)",
-        "image": "assets/Projects/medilog.png",
-        "tags": [
-            "MERN Stack",
-            "MongoDB",
-            "Real time"
-        ],
-        "github": "https://github.com/868Rahul/HM0055_Code200",
-        "demo": null
-    },
-    {
-        "title": "Drone Surveillance System",
-        "description": "Developed an intelligent drone surveillance system integrating YOLOv11 based object detection, FaceNet facial recognition, and crowd density analysis across drone and CCTV video feeds. Implemented asynchronous communication using FastAPI and WebSockets and explored PPO based reinforcement learning for autonomous drone navigation in a PyBullet simulation.",
-        "image": "assets/Projects/drone-surveillance.png",
-        "tags": [
-            ".NET",
-            "AI/ML",
-            "OpenCV",
-            "WebSocket"
-        ],
-        "github": "https://github.com/868Rahul/Drone-Surveillance-System",
-        "demo": "https://aadim112.github.io/HM0055_Code200/"
     },
     {
         "title": "ReelLocal",
@@ -96,9 +104,34 @@
             "MERN Stack",
             "Socket.io",
             "WebSocket",
-            "Real time"
+            "Real-time"
         ],
-        "github": "https://github.com/868Rahul/Reel_Local",
+        "github": "https://github.com/868Rahul/ReelLocal",
         "demo": "https://reel-local.vercel.app/"
+    },
+    {
+        "title": "MediLog",
+        "description": "Medical data platform for simplified patient record management and real time access to critical information (First Hackathon)",
+        "image": "assets/Projects/medilog.png",
+        "tags": [
+            "MERN Stack",
+            "MongoDB",
+            "Real-time"
+        ],
+        "github": "https://github.com/868Rahul/HM0055_Code200",
+        "demo": "https://aadim112.github.io/HM0055_Code200/"
+    },
+    {
+        "title": "Portfolio Website",
+        "description": "Designed and built this responsive portfolio with expandable project descriptions, links to source code and a downloadable resume. Project entries load from JSON so I can update them without editing the page layout.",
+        "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "JSON"
+        ],
+        "github": "https://github.com/868Rahul/Portfolio",
+        "demo": "https://868rahul.github.io/Portfolio/",
+        "image": "assets/Projects/portfolio.png"
     }
 ]

@@ -136,7 +136,7 @@ function projectRow(project, index) {
       </div>
       ${project.image ? `
         <div class="proj__thumb">
-          <img src="${safeUrl(project.image)}" alt="${escapeHtml(title)} screenshot" loading="lazy"
+          <img src="${safeUrl(project.image)}" alt="${escapeHtml(project.imageAlt || title + ' preview')}" loading="lazy"
                onerror="this.closest('.proj__thumb').style.display='none'">
         </div>` : ''}
     </article>`;
